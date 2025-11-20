@@ -21,7 +21,7 @@ if (!defined('M_PI')) { define('M_PI', 3.14159265358979323846); }
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 
     <!-- Custom CSS (Asumsi path ini benar dalam konteks PHP Anda) -->
-    <link href="<?= base_url('css/style.css') ?>" rel="stylesheet" />
+    <link href="/css/style.css" rel="stylesheet">
 </head>
 
 <body data-theme="light">
@@ -415,7 +415,7 @@ if (!defined('M_PI')) { define('M_PI', 3.14159265358979323846); }
     // J. JAVASCRIPT LINKS
     // ====================================================================-->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="<?= base_url('js/cv_script.js') ?>"></script>
+    <script src="/js/cv_script.js"></script>
 </body>
 
 </html>

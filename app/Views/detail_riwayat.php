@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700|Poppins:400,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 
-    <link rel="stylesheet" href="<?= base_url('css/style.css') ?>">
+    <link href="/css/style.css" rel="stylesheet">
 </head>
 
 <body data-theme="light">
@@ -266,7 +266,7 @@ if (!defined('M_PI')) {
         </section>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="<?= base_url('js/cv_script.js') ?>"></script>
+<script src="/js/cv_script.js"></script>
 
 </body>
 </html>
